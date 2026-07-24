@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Ular Tangga Sejarah RIS–NKRI</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <p class="label-header">Permainan Pembelajaran Sejarah</p>
+
+    <h1>Jejak Kembali ke NKRI</h1>
+
+    <p>
+      Ular Tangga Sejarah • RIS 1949–NKRI 1950 • 100 Petak
+    </p>
+  </header>
+
+  <main class="game-layout">
+    <!-- PAPAN PERMAINAN -->
+    <section class="board-container">
+      <div
+        id="board"
+        class="board"
+        aria-label="Papan ular tangga 100 petak"
+      ></div>
+
+      <div class="legend">
+        <span>↗ Tangga Persatuan</span>
+        <span>〰 Ular Perpecahan</span>
+        <span>◆ Tonggak Sejarah</span>
+      </div>
+    </section>
+
+    <!-- PANEL PERMAINAN -->
+    <aside class="sidebar">
+      <section class="card player-card">
+        <div>
+          <p class="small-label">PERJALANANMU</p>
+
+          <h2>
+            Petak <span id="position">1</span>
+            <small>dari 100</small>
+          </h2>
+
+          <div class="progress">
+            <div id="progress-bar"></div>
+          </div>
+
+          <p id="status-text">
+            Mulailah perjalanan menuju NKRI.
+          </p>
+        </div>
+
+        <div class="score">
+          <strong id="score">0</strong>
+          <span>POIN</span>
+        </div>
+      </section>
+
+      <!-- TOMBOL DADU -->
+      <button id="roll-button" class="roll-button">
+        <span id="dice">🎲</span>
+
+        <span>
+          <strong id="roll-text">KOCOK DADU</strong>
+          <small>Uji pengetahuan sejarahmu</small>
+        </span>
+      </button>
+
+      <!-- LINIMASA -->
+      <section class="card timeline">
+        <h3>Linimasa RIS–NKRI</h3>
+
+        <div class="timeline-item">
+          <strong>27 Desember 1949</strong>
+          <span>Penyerahan kedaulatan kepada RIS</span>
+        </div>
+
+        <div class="timeline-item">
+          <strong>3 April 1950</strong>
+          <span>Mosi Integral Mohammad Natsir</span>
+        </div>
+
+        <div class="timeline-item">
+          <strong>17 Agustus 1950</strong>
+          <span>Indonesia kembali menjadi NKRI</span>
+        </div>
+      </section>
+
+      <!-- PERTANYAAN -->
+      <section class="card question-card">
+        <h3>✦ Tantangan Sejarah ✦</h3>
+
+        <p id="question">
+          Kocok dadu untuk mendapatkan pertanyaan.
+        </p>
+
+        <div id="answers" class="answers"></div>
+
+        <p id="feedback" class="feedback"></p>
+      </section>
+
+      <div class="action-buttons">
+        <button id="help-button" class="secondary-button">
+          ? Cara Bermain
+        </button>
+
+        <button id="reset-button" class="secondary-button">
+          ↻ Mulai Ulang
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- MODAL PETUNJUK -->
+  <div id="help-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-modal" class="close-button">
+        ×
+      </button>
+
+      <p class="small-label">PETUNJUK PERMAINAN</p>
+
+      <h2>Kawal Indonesia Menuju NKRI</h2>
+
+      <ol>
+        <li>
+          Klik tombol <strong>Kocok Dadu</strong>.
+        </li>
+
+        <li>
+          Jawab pertanyaan sejarah yang muncul.
+        </li>
+
+        <li>
+          Jawaban benar memberikan 20 poin dan membuat pion bergerak.
+        </li>
+
+        <li>
+          Tangga membuat pion naik, sedangkan ular membuat pion turun.
+        </li>
+
+        <li>
+          Capai petak 100 menggunakan angka dadu yang tepat.
+        </li>
+      </ol>
+
+      <button id="start-button" class="primary-button">
+        Mulai Bermain
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
